@@ -1,0 +1,436 @@
+[
+    {
+        "id": "1ae7ab70-7e3d-4ff5-b2e5-071f2ddc5508",
+        "type": "email",
+        "content": {
+            "from": "Aditya Pawar <ap7779852@gmail.com>",
+            "subject": "Spam",
+            "message": "Congratulations you have won 50,000 claim it\r\n"
+        },
+        "result": {
+            "model_prediction": "spam",
+            "gemini_prediction": {
+                "prediction": "spam",
+                "reason": "This email uses classic spam tropes: an unsolicited 'congratulations' for winning a large, unspecified sum of money, with an immediate call to action ('claim it') and no context or sender details. It's a common tactic used in phishing or scam attempts.",
+                "recommendation": "Delete immediately and do not interact with it. Do not click any links or reply.",
+                "spam_words": [
+                    "Congratulations you have won",
+                    "50,000",
+                    "claim it"
+                ]
+            }
+        },
+        "timestamp": "2025-10-07T23:09:04.202871"
+    },
+    {
+        "id": "0456eebf-33eb-4752-89df-a9fc7d5b568f",
+        "type": "email",
+        "content": {
+            "from": "Google AI Studio <googleaistudio-noreply@google.com>",
+            "subject": "Hi Spam Detection, welcome to Google AI Studio",
+            "message": "Email not displaying correctly? View it  \r\nonline<https://notifications.google.com/g/vib/AF5yWjCNlbv6s6uFygl_li0kU1Dg8nlBRTLiD3UID5lN6Avbz3UMHNt28GoInN9b0KFpWPhiKYYupfT4cJfYKZsC0x_A2D1TZQbCMVuFRVKWGC0V0PKJJBwnallHf0JimgklWMs>\r\n\r\nWelcome to Google AI Studio\r\n\r\nThe fastest path from prompt to producti"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email content, including the phrase 'Welcome to Google AI Studio' and the link pointing to a legitimate Google domain (notifications.google.com), suggests it is a genuine communication from Google regarding a product announcement or onboarding. The 'Email not displaying correctly?' header is also standard for legitimate HTML emails.",
+                "recommendation": "Safe to open and review.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-18T11:04:56.558662"
+    },
+    {
+        "id": "04ae8a4f-9595-42ee-91a2-33c39c9e76f4",
+        "type": "email",
+        "content": {
+            "from": "Google <no-reply@accounts.google.com>",
+            "subject": "Security alert",
+            "message": "[image: Google]\r\nApp password created to sign in to your account\r\n\r\n\r\nspam.detection.viit@gmail.com\r\nIf you didn't generate this password for Mail, someone might be using your\r\naccount. Check and secure your account now.\r\nCheck activity\r\n<https://accounts.google.com/AccountChooser?Email=spam.detecti"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "spam",
+                "reason": "This email is highly suspicious and likely a phishing attempt. The primary red flag is the truncated URL ('https://accounts.google.com/AccountChooser?Email=spam.detecti'). Legitimate security alerts from Google would never contain a broken or incomplete URL. Phishers often use legitimate-looking domains combined with truncation or slight misspellings to trick users into clicking malicious links. The urgent tone ('someone might be using your account. Check and secure your account now.') is also a common tactic in phishing emails to create panic and encourage hasty actions.",
+                "recommendation": "Delete immediately. Do NOT click on any links in this email. If you are concerned about your Google account security, go directly to Google's official website (accounts.google.com) in your browser and check your activity there.",
+                "spam_words": [
+                    "App password created",
+                    "someone might be using your account",
+                    "Check and secure your account now",
+                    "Check activity",
+                    "truncated URL"
+                ]
+            }
+        },
+        "timestamp": "2025-10-18T11:09:29.215749"
+    },
+    {
+        "id": "c33fc068-bc06-47bd-aebf-08a7e6d0a565",
+        "type": "email",
+        "content": {
+            "from": "Google <no-reply@accounts.google.com>",
+            "subject": "Security alert",
+            "message": "[image: Google]\r\nApp password used to sign in was removed\r\n\r\n\r\nspam.detection.viit@gmail.com\r\nIf you didn't remove this password, someone might be using your account.\r\nCheck and secure your account now.\r\nCheck activity\r\n<https://accounts.google.com/AccountChooser?Email=spam.detection.viit@gmail.com&"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email content, including the language, Google branding reference, and the explicit URL (`https://accounts.google.com/AccountChooser?...`), is consistent with a legitimate security notification from Google. The provided URL points to a genuine Google domain (`accounts.google.com`) and a known Google service, with no obvious signs of malformation or spoofing within the displayed text.",
+                "recommendation": "While the email *appears* legitimate based on its content, always exercise extreme caution with security alerts. **Do not click links directly from emails** to manage security settings. Instead, if you are concerned, manually navigate to accounts.google.com in your web browser and check your security settings directly from the official website.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-18T11:21:05.394680"
+    },
+    {
+        "id": "8f01bbf1-df61-4149-8e26-dfd73f0369b5",
+        "type": "email",
+        "content": {
+            "from": "Google AI Studio <googleaistudio-noreply@google.com>",
+            "subject": "Just shipped: New API key page, playground revamp, and more!",
+            "message": "Email not displaying correctly? View it  \r\nonline<https://notifications.google.com/g/vib/AF5yWjCL1E_Hl51Ec6GPme4SmykR64PV1mDhOtnXyen7uUBgZ4h0iW_03bwgorYvgPVTWFm6frar2IirOjlxq6LH--IFjSIpxSpUGyYEBHDQmUbHrWZpuDlk1-vCnpOQLhbj6TU>\r\n\r\nGoogle AI  \r\nStudio<https://c.gle/AF5yWjBMsR5N0TKCgzzWxMfncKZy31lMPaBAcU4fOzCTqMZE1luQYv8s7QS0Pjm7KAY3SJRVD8aijBZQjiitiGK7uBXmu28AQKEf1hLmbxr42XUVFue3EC9ET-ekaLUEwROWm7XGpIHYwcjuJNz794pFhVuDq2zbCXRLTos3obshz0Uz1NuxhhPdFQXXolJN5SUOHIKtPKg7uqyFdGIENY1mippsPJQ>\r\n\r\nScreenshot of Google AI Studio's dark-themed interface displaying available  \r\nAI models like Gemini 2.5 Pro "
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email content discusses a legitimate Google product (Google AI Studio, Gemini AI models) and all provided links point to legitimate Google domains (`notifications.google.com` and `c.gle`, which is a Google URL shortener). There are no typical spam indicators such as suspicious attachments, urgent language, requests for personal information, or unsolicited offers.",
+                "recommendation": "Safe to open and click links if interested in Google AI Studio updates.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-19T12:06:37.283541"
+    },
+    {
+        "id": "99756ae6-e5f3-4fe8-b56b-37e8c302b1bd",
+        "type": "email",
+        "content": {
+            "from": "Aditya Pawar <ap7779852@gmail.com>",
+            "subject": "Spam",
+            "message": "Congratulations you have won 50,000 claim it\r\n"
+        },
+        "result": {
+            "model_prediction": "spam",
+            "gemini_prediction": {
+                "prediction": "spam",
+                "reason": "The email uses classic spam tactics: an unsolicited 'winnings' notification, a large unspecified sum of money, and an urgent call to action ('claim it') without any context, sender details, or explanation of how the 'prize' was won. This is a common characteristic of prize or lottery scams.",
+                "recommendation": "Delete immediately and do not reply or click any links. Mark as junk/spam if your email client allows.",
+                "spam_words": [
+                    "Congratulations you have won",
+                    "won 50,000",
+                    "claim it"
+                ]
+            }
+        },
+        "timestamp": "2025-10-19T17:10:02.970686"
+    },
+    {
+        "id": "cc66d558-02cd-4d2f-989b-5da7b95e5f0f",
+        "type": "email",
+        "content": {
+            "from": "Google <no-reply@accounts.google.com>",
+            "subject": "Security alert",
+            "message": "[image: Google]\r\nApp password used to sign in was removed\r\n\r\n\r\nspam.detection.viit@gmail.com\r\nIf you didn't remove this password, someone might be using your account.\r\nCheck and secure your account now.\r\nCheck activity\r\n<https://accounts.google.com/AccountChooser?Email=spam.detection.viit@gmail.com&continue=https://myaccount.google.com/alert/nt/1759980414556?rfn%3D269%26rfnc%3D1%26eid%3D-7453576354914350220%26et%3D0>\r\nYou can also see security activity at\r\nhttps://myaccount.google.com/notifications\r\nYou received this email to let you know about important changes to your\r\nGoogle Account and ser"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email content, including the specific mention of the recipient's email address (spam.detection.viit@gmail.com) and the use of legitimate Google URLs (accounts.google.com and myaccount.google.com) for security activity and account management, strongly suggests it's a genuine security notification from Google regarding an 'App password' removal. The language and call to action are consistent with authentic security alerts.",
+                "recommendation": "Be cautious. While the email appears legitimate based on its content and links, it's always best practice to navigate directly to your Google Account security settings (e.g., by typing myaccount.google.com into your browser) and check for alerts there, rather than clicking links directly from an email, especially for security-related notifications. The truncated sentence at the end is a minor anomaly, but not enough to classify it as definite spam given the strong indicators of legitimacy.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-19T17:10:22.630159"
+    },
+    {
+        "id": "f05488b3-5b2e-43a7-8efb-44997b8dd91d",
+        "type": "manual",
+        "content": {
+            "from": "Manual Input",
+            "subject": "Manual Analysis",
+            "message": "Hello\n"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email content consists solely of a common greeting ('Hello'). Without any additional context, such as a sender, subject line, or further body text, there are no indicators of spam (e.g., suspicious links, urgent requests, financial offers, grammatical errors). It's an incomplete message, but not inherently spam based on the provided text.",
+                "recommendation": "Be cautious. While the content itself is not spam, very short, context-less emails can sometimes be precursors to phishing attempts or tests by spammers. If the sender is unknown or unexpected, do not reply or click any links if they appear in a subsequent message without verifying the sender's legitimacy.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-19T17:11:07.177952"
+    },
+    {
+        "id": "de302186-451f-4594-a25f-2d0c94d1ec45",
+        "type": "email",
+        "content": {
+            "from": "Google <no-reply@accounts.google.com>",
+            "subject": "Security alert",
+            "message": "[image: Google]\r\nApp password created to sign in to your account\r\n\r\n\r\nspam.detection.viit@gmail.com\r\nIf you didn't generate this password for Mail, someone might be using your\r\naccount. Check and secure your account now.\r\nCheck activity\r\n<https://accounts.google.com/AccountChooser?Email=spam.detection.viit@gmail.com&continue=https://myaccount.google.com/alert/nt/1760703061574?rfn%3D20%26rfnc%3D1%26eid%3D-7921714985526040793%26et%3D0>\r\nYou can also see security activity at\r\nhttps://myaccount.google.com/notifications\r\nYou received this email to let you know about important changes to your\r\nGoogl"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "This appears to be a legitimate security alert from Google. The links provided within the email direct to official Google domains (`accounts.google.com` and `myaccount.google.com`), which is a strong indicator of authenticity for security notifications.",
+                "recommendation": "If the email address `spam.detection.viit@gmail.com` is yours and you did not create an app password, click the official Google links (e.g., 'Check activity') to review your account security directly on Google's website. If this email address does not belong to you, you can safely ignore this email.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-25T00:29:39.095771"
+    },
+    {
+        "id": "751d22b6-5eb7-45dc-aeb0-56f63234cffe",
+        "type": "manual",
+        "content": {
+            "from": "Manual Input",
+            "subject": "Manual Analysis",
+            "message": "hello"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email contains only the common greeting 'hello'. It lacks any typical spam indicators such as suspicious links, urgent requests, unusual offers, or aggressive language. However, its extreme brevity and lack of context make it unusual and potentially a probing message rather than a complete communication.",
+                "recommendation": "Be cautious. While 'hello' itself is not a spam indicator, an email with only a greeting from an unknown or unexpected sender can sometimes be a test to verify an active email address, or a precursor to a more elaborate phishing attempt. Do not reply if the sender is unknown or unexpected. If you know the sender, you might ask for more context.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-25T00:54:06.402057"
+    },
+    {
+        "id": "288e7ae2-e78a-4611-8ebd-6ea49e708e58",
+        "type": "manual",
+        "content": {
+            "from": "Manual Input",
+            "subject": "Manual Analysis",
+            "message": "nj"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "spam",
+                "reason": "The email content is extremely short ('nj') and completely lacks context or meaningful information, which is highly unusual for a legitimate email. This extreme brevity often indicates an accidental send, a test, or a truncated message, making it suspicious and likely unwanted.",
+                "recommendation": "Delete immediately, especially if the sender is unknown. Do not reply or click on anything if it were a longer, but still suspicious, message.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-25T00:55:32.564532"
+    },
+    {
+        "id": "a43db690-921e-4388-aead-824554fe455f",
+        "type": "manual",
+        "content": {
+            "from": "Manual Input",
+            "subject": "Manual Analysis",
+            "message": "nice"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email is extremely short and contains only a single common, benign word ('nice'). It lacks any typical indicators of spam, such as suspicious links, urgent requests, financial offers, unsolicited attachments, or grammatical errors. However, its brevity could be unusual in some contexts.",
+                "recommendation": "Be cautious. While the content itself is not spam, such a short and context-free email might warrant a moment of thought, especially if the sender is unknown. If the sender is known, it's likely a brief, legitimate message.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-25T00:57:22.205436"
+    },
+    {
+        "id": "afb1ed1f-8536-4d94-b82f-561589aa4943",
+        "type": "manual",
+        "content": {
+            "from": "Manual Input",
+            "subject": "Manual Analysis",
+            "message": "nice"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email consists solely of a single, common English word (\"nice\") with no other typical indicators of spam such as suspicious links, attachments, urgent requests, generic greetings, unusual formatting, or poor grammar. Without further context (sender, subject line), there is no evidence to classify it as spam.",
+                "recommendation": "Be cautious. While the content itself is not spammy, its extreme brevity and lack of context could sometimes be a precursor to a phishing attempt or simply an incomplete message. If you don't recognize the sender or if the message is unexpected, consider replying cautiously to seek clarification or verify the sender's identity. If you recognize the sender and a short message is typical, it's likely safe.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-25T00:58:31.173591"
+    },
+    {
+        "id": "730a9bd8-88b3-4c09-8110-3d8314d5da15",
+        "type": "email",
+        "content": {
+            "from": "Twilio Customer Experience <customerexperience@survey.twilio.com>",
+            "subject": "Share some quick feedback?",
+            "message": "<https://www.twilio.com/> Hi Spam Detection,\r\n\r\nTo help Twilio provide you the best experience possible, we'd like your help\r\nwith this very brief survey.\r\n\r\n\r\n\r\nOn a scale from 0-10, how likely are you to recommend Twilio to a friend or\r\ncolleague? Not at all likely Extremely likely 0\r\n<https://surveys.twilio.com/jfe/form/SV_6g8060mWx11oOMt?Q_DL=KAVklYeNscGeanx_6g8060mWx11oOMt_CGC_DIam9VCdcHYM513&Q_CHL=email&Q_PopulateResponse=%7B%22QID1%22:%220%22%7D&Q_PopulateValidate=1&invite_date=10/20/25\r\n8:17 AM IST&NPS_score=0> 1\r\n<https://surveys.twilio.com/jfe/form/SV_6g8060mWx11oOMt?Q_DL=KAVklYeNscG"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email is a survey request from Twilio, a legitimate company. The links provided point to official Twilio domains (www.twilio.com and surveys.twilio.com), which is a strong indicator of legitimacy. The content and tone are professional and consistent with a standard customer feedback survey.",
+                "recommendation": "Safe to click links and participate in the survey if you wish. It appears to be a legitimate request from Twilio.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-25T01:14:34.830438"
+    },
+    {
+        "id": "953885af-ee30-4885-8922-583fd5b80ec8",
+        "type": "email",
+        "content": {
+            "from": "Google AI Studio <googleaistudio-noreply@google.com>",
+            "subject": "Just shipped: New API key page, playground revamp, and more!",
+            "message": "Email not displaying correctly? View it  \r\nonline<https://notifications.google.com/g/vib/AF5yWjCL1E_Hl51Ec6GPme4SmykR64PV1mDhOtnXyen7uUBgZ4h0iW_03bwgorYvgPVTWFm6frar2IirOjlxq6LH--IFjSIpxSpUGyYEBHDQmUbHrWZpuDlk1-vCnpOQLhbj6TU>\r\n\r\nGoogle AI  \r\nStudio<https://c.gle/AF5yWjBMsR5N0TKCgzzWxMfncKZy31lMPaBAcU4fOzCTqMZE1luQYv8s7QS0Pjm7KAY3SJRVD8aijBZQjiitiGK7uBXmu28AQKEf1hLmbxr42XUVFue3EC9ET-ekaLUEwROWm7XGpIHYwcjuJNz794pFhVuDq2zbCXRLTos3obshz0Uz1NuxhhPdFQXXolJN5SUOHIKtPKg7uqyFdGIENY1mippsPJQ>\r\n\r\nScreenshot of Google AI Studio's dark-themed interface displaying available  \r\nAI models like Gemini 2.5 Pro "
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email content references legitimate Google products (Google AI Studio, Gemini 2.5 Pro) and the embedded links point to authentic Google domains (`notifications.google.com` and `c.gle`, which is a Google-owned URL shortener). The language is professional and consistent with a product announcement or update.",
+                "recommendation": "Safe to open and interact with, as it appears to be a legitimate communication from Google.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-25T01:14:40.713402"
+    },
+    {
+        "id": "6fef629a-96ec-4a0f-b509-0ebf69573e32",
+        "type": "email",
+        "content": {
+            "from": "Twilio Customer Experience <customerexperience@survey.twilio.com>",
+            "subject": "Share some quick feedback?",
+            "message": "<https://www.twilio.com/> Hi Spam Detection,\r\n\r\nTo help Twilio provide you the best experience possible, we'd like your help\r\nwith this very brief survey.\r\n\r\n\r\n\r\nOn a scale from 0-10, how likely are you to recommend Twilio to a friend or\r\ncolleague? Not at all likely Extremely likely 0\r\n<https://surveys.twilio.com/jfe/form/SV_6g8060mWx11oOMt?Q_DL=KAVklYeNscGeanx_6g8060mWx11oOMt_CGC_DIam9VCdcHYM513&Q_CHL=email&Q_PopulateResponse=%7B%22QID1%22:%220%22%7D&Q_PopulateValidate=1&invite_date=10/20/25\r\n8:17 AM IST&NPS_score=0> 1\r\n<https://surveys.twilio.com/jfe/form/SV_6g8060mWx11oOMt?Q_DL=KAVklYeNscG"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email originates from Twilio (indicated by links to twilio.com and surveys.twilio.com, which are legitimate domains). It requests participation in a standard customer satisfaction survey (NPS) and contains no suspicious language, urgent calls to action, or requests for sensitive personal information beyond the survey responses.",
+                "recommendation": "Safe to click on the survey links if you are a Twilio customer and wish to provide feedback. Be cautious if you do not have an existing relationship with Twilio, but based on the content alone, it appears legitimate.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-25T01:15:41.516152"
+    },
+    {
+        "id": "37e77ea2-a8bc-4eb0-aabf-0d4824879f78",
+        "type": "email",
+        "content": {
+            "from": "Google AI Studio <googleaistudio-noreply@google.com>",
+            "subject": "Just shipped: New API key page, playground revamp, and more!",
+            "message": "Email not displaying correctly? View it  \r\nonline<https://notifications.google.com/g/vib/AF5yWjCL1E_Hl51Ec6GPme4SmykR64PV1mDhOtnXyen7uUBgZ4h0iW_03bwgorYvgPVTWFm6frar2IirOjlxq6LH--IFjSIpxSpUGyYEBHDQmUbHrWZpuDlk1-vCnpOQLhbj6TU>\r\n\r\nGoogle AI  \r\nStudio<https://c.gle/AF5yWjBMsR5N0TKCgzzWxMfncKZy31lMPaBAcU4fOzCTqMZE1luQYv8s7QS0Pjm7KAY3SJRVD8aijBZQjiitiGK7uBXmu28AQKEf1hLmbxr42XUVFue3EC9ET-ekaLUEwROWm7XGpIHYwcjuJNz794pFhVuDq2zbCXRLTos3obshz0Uz1NuxhhPdFQXXolJN5SUOHIKtPKg7uqyFdGIENY1mippsPJQ>\r\n\r\nScreenshot of Google AI Studio's dark-themed interface displaying available  \r\nAI models like Gemini 2.5 Pro "
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email content refers to legitimate Google products (Google AI Studio, Gemini 2.5 Pro) and the embedded links point to official Google domains (notifications.google.com and c.gle, which is a Google shortlink domain). There are no common indicators of spam such as urgent requests, suspicious offers, or poor grammar.",
+                "recommendation": "Safe to view and interact with. This appears to be an official communication from Google.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-10-25T01:15:48.003064"
+    },
+    {
+        "id": "483a8cda-73b2-445b-b3b4-4a4531a673a9",
+        "type": "manual",
+        "content": {
+            "from": "",
+            "subject": "",
+            "message": "Hello, Good Morning"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email content consists only of a polite and generic greeting ('Hello, Good Morning'). There are no suspicious links, attachments, urgent requests, unusual formatting, or common spam keywords present in this short phrase.",
+                "recommendation": "Be cautious. While the provided text itself is not spam, such a short and generic greeting could be the first line of a phishing attempt or an unsolicited message. Do not reply or click any links if the sender is unknown or unexpected.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-11-05T10:21:27.226406"
+    },
+    {
+        "id": "06a2c482-9c55-4711-8227-a2c624443938",
+        "type": "email",
+        "content": {
+            "from": "Google <no-reply@accounts.google.com>",
+            "subject": "Help strengthen the security of your Google Account",
+            "message": "[image: Google]\r\n\r\n\r\n\r\nRemove access from devices you don't use anymore\r\n\r\n\r\nspam.detection.viit@gmail.com\r\n\r\n\r\nYou haven't used your Google Account on your Vivo iQOO Z6 Pro in a while.\r\nYou should only stay signed in on devices that you use and trust.\r\nMake sure your account is no longer on this device and see other\r\npersonalized recommendations in the Security Checkup\r\n<https://accounts.google.com/AccountChooser?Email=spam.detection.viit@gmail.com&continue=https://myaccount.google.com/security-checkup?utm_source%3Dgoogle%26utm_medium%3Demail%26utm_campaign%3Dsap%26aneid%3D-352382096588887969"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "This email appears to be a legitimate security notification from Google. It provides standard security advice, mentions a specific device associated with the account, and the embedded links point to official Google domains (`accounts.google.com` and `myaccount.google.com`) for security checkup.",
+                "recommendation": "Safe to review. You can click the link to manage your Google account's security settings, but as a general best practice, always verify the sender and the full URL before clicking links in any email.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-11-05T10:27:48.798938"
+    },
+    {
+        "id": "45daf671-46d8-4849-9b1e-b1462ecfdd98",
+        "type": "email",
+        "content": {
+            "from": "Aditya Pawar <ap7779852@gmail.com>",
+            "subject": "",
+            "message": "Your OTP is 956181. Use this to verify your mobile number on Zepto. Valid\r\nfor 5 minutes. BsISnWdUg0y\r\n"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email content is formatted like a standard One-Time Password (OTP) message for a legitimate service (Zepto), including a clear code and expiration time. This is typical for transactional messages.",
+                "recommendation": "Be extremely cautious. If you *did not* initiate a mobile number verification on Zepto, do not use this OTP or share it with anyone. This could indicate someone else is trying to access your account. If you *did* initiate the verification, then it is likely legitimate.",
+                "spam_words": [
+                    "BsISnWdUg0y"
+                ]
+            }
+        },
+        "timestamp": "2025-11-05T10:28:03.056703"
+    },
+    {
+        "id": "3f681035-2f5e-4ebf-a7dc-b2d74f89d689",
+        "type": "email",
+        "content": {
+            "from": "Google <no-reply@accounts.google.com>",
+            "subject": "Help strengthen the security of your Google Account",
+            "message": "[image: Google]\r\n\r\n\r\n\r\nRemove access from devices you don't use anymore\r\n\r\n\r\nspam.detection.viit@gmail.com\r\n\r\n\r\nYou haven't used your Google Account on your Vivo iQOO Z6 Pro in a while.\r\nYou should only stay signed in on devices that you use and trust.\r\nMake sure your account is no longer on this device and see other\r\npersonalized recommendations in the Security Checkup\r\n<https://accounts.google.com/AccountChooser?Email=spam.detection.viit@gmail.com&continue=https://myaccount.google.com/security-checkup?utm_source%3Dgoogle%26utm_medium%3Demail%26utm_campaign%3Dsap%26aneid%3D-352382096588887969"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email appears to be a legitimate security notification from Google. The embedded links point to official Google domains (accounts.google.com and myaccount.google.com), and the content is specific to Google account security, mentioning a particular device model. There are no suspicious grammatical errors or typical spamming tactics.",
+                "recommendation": "Safe to review. While the links appear legitimate, it's always good practice to hover over any links to confirm their destination before clicking, or navigate directly to your Google Security Checkup via your browser.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-11-05T10:33:26.309598"
+    },
+    {
+        "id": "7e768139-3a19-4784-81c2-638ff282757d",
+        "type": "email",
+        "content": {
+            "from": "Aditya Pawar <ap7779852@gmail.com>",
+            "subject": "",
+            "message": "Your OTP is 956181. Use this to verify your mobile number on Zepto. Valid\r\nfor 5 minutes. BsISnWdUg0y\r\n"
+        },
+        "result": {
+            "model_prediction": "not spam",
+            "gemini_prediction": {
+                "prediction": "not spam",
+                "reason": "The email appears to be a legitimate transactional message, providing a One-Time Password (OTP) for a known service (Zepto) with a specified validity period. It lacks common spam indicators such as unsolicited offers, suspicious links, or grammatical errors. This format is typical for account verification or login processes.",
+                "recommendation": "Be cautious. Only use this OTP if you specifically initiated a request to verify your mobile number on Zepto. If you did not request this OTP, do not use it, and consider checking your Zepto account for unusual activity or contacting their support.",
+                "spam_words": []
+            }
+        },
+        "timestamp": "2025-11-05T10:33:33.129240"
+    }
+]
